@@ -1,0 +1,20 @@
+.experience {
+  height: 100svh;
+}
+
+.hero {
+  position: relative;
+}
+
+.side-title {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.loading,
+#explore,
+.nav,
+#scroll-cue,
+[data-buy] {
+  display: none;
+}

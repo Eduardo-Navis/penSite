@@ -1,0 +1,317 @@
+@media (min-width: 1800px) {
+  .copy {
+    top: 28%;
+  }
+}
+
+@media (max-height: 760px) and (min-width: 761px) {
+  .header {
+    height: 88px;
+  }
+
+  .copy {
+    top: 23%;
+  }
+
+  h1 {
+    font-size: clamp(52px, 5.5vw, 82px);
+  }
+
+  .eyebrow {
+    margin-bottom: 20px;
+  }
+
+  .description {
+    margin-top: 24px;
+  }
+
+  .bottom-bar {
+    bottom: 28px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .identity-caption {
+    display: none;
+  }
+
+  .nav {
+    gap: 24px;
+  }
+
+  .copy {
+    width: 54vw;
+  }
+
+  h1 {
+    font-size: clamp(48px, 5.8vw, 68px);
+  }
+}
+
+@media (max-width: 1100px) and (orientation: portrait) {
+  :root {
+    --gutter: 24px;
+  }
+
+  .header {
+    height: 80px;
+    grid-template-columns: 1fr auto;
+  }
+
+  .identity-name {
+    font-size: 1.3rem;
+  }
+
+  .identity-caption {
+    display: inline;
+    font-size: 0.5625rem;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .icon-button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .copy {
+    top: 116px;
+    width: calc(100% - 48px);
+  }
+
+  .eyebrow {
+    font-size: 0.625rem;
+    margin-bottom: 20px;
+    gap: 12px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 11.2vw, 76px);
+    line-height: 1;
+    letter-spacing: -0.07em;
+  }
+
+  .description {
+    width: 100%;
+    max-width: 340px;
+    margin-top: 20px;
+    font-size: 0.875rem;
+    line-height: 1.7;
+  }
+
+  .film {
+    object-position: 52% 50%;
+  }
+
+  .scene::after {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.92),
+      rgba(255, 255, 255, 0.75) 30%,
+      transparent 55%,
+      rgba(255, 255, 255, 0.65)
+    );
+  }
+
+  .actions {
+    top: auto;
+    bottom: 100px;
+    gap: 24px;
+  }
+
+  .button-primary {
+    padding: 0 24px;
+    min-height: 50px;
+  }
+
+  .side-title {
+    top: 56%;
+    right: 18px;
+    font-size: clamp(10.5px, 1.5svh, 14px);
+  }
+
+  .closing {
+    top: 140px;
+  }
+
+  .closing h2 {
+    font-size: 48px;
+  }
+
+  .closing p {
+    font-size: 0.625rem;
+    margin-bottom: 20px;
+  }
+
+  .bottom-bar {
+    bottom: max(28px, env(safe-area-inset-bottom));
+    grid-template-columns: 1fr auto;
+  }
+
+  .scene-caption {
+    gap: 10px;
+  }
+
+  .caption-rule {
+    width: 24px;
+  }
+
+  .scene-name {
+    font-size: 0.625rem;
+  }
+
+  .edition {
+    display: none;
+  }
+
+  .scroll-cue {
+    font-size: 0.5625rem;
+    gap: 8px;
+  }
+
+  .loading {
+    bottom: 72px;
+    left: 24px;
+    right: auto;
+    text-align: left;
+    font-size: 0.625rem;
+  }
+}
+
+@media (max-width: 760px) and (max-height: 720px) and (orientation: portrait) {
+  .copy {
+    top: 94px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 10.7vw, 44px);
+  }
+
+  .description {
+    margin-top: 14px;
+    max-width: 275px;
+  }
+
+  .actions {
+    bottom: 84px;
+  }
+
+  .bottom-bar {
+    bottom: 24px;
+  }
+
+  .loading {
+    bottom: 62px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1100px) and (orientation: portrait) {
+  .description {
+    max-width: 380px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .identity-caption {
+    display: none;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .header {
+    height: 64px;
+    grid-template-columns: 1fr auto;
+  }
+
+  .identity-caption,
+  .nav,
+  .description,
+  .edition {
+    display: none;
+  }
+
+  .copy {
+    top: 90px;
+    width: 54%;
+  }
+
+  .eyebrow {
+    font-size: 0.625rem;
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-size: 46px;
+  }
+
+  .actions {
+    top: var(--actions-top);
+    bottom: auto;
+    gap: 16px;
+  }
+
+  .button-primary {
+    min-height: 42px;
+    padding: 0 18px;
+  }
+
+  .bottom-bar {
+    bottom: 18px;
+    grid-template-columns: 1fr auto;
+  }
+
+  .side-title {
+    top: 51%;
+    font-size: min(11px, 2.8svh);
+  }
+
+  .closing {
+    top: 100px;
+  }
+
+  .closing h2 {
+    font-size: 38px;
+  }
+}
+
+/* Accessibility preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .veil {
+    display: none;
+  }
+
+  .experience {
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .hero {
+    position: relative;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .text-stroke-outline {
+    color: CanvasText;
+    -webkit-text-stroke: 0;
+  }
+
+  .button-primary {
+    border: 1px solid ButtonText;
+  }
+}
