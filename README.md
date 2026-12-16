@@ -2,6 +2,8 @@
 
 Página estática com uma única Hero. A rolagem controla o tempo do vídeo. O navegador carrega os módulos JavaScript diretamente, sem compilação.
 
+Consulte o [mapa de arquivos](./MAPA-DE-ARQUIVOS.md) para ver a função de cada arquivo do projeto, incluindo mídias e referências.
+
 ## Executar localmente
 
 Na raiz do projeto, inicie um servidor HTTP.
