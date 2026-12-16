@@ -1,0 +1,20 @@
+**EXEMPLO DE PROMPT** 
+
+Preciso de ajuda pra criar um prompt para um agente de IA que vai criar um site pra mim.
+
+Quero que ele crie um index.html contendo uma Hero apenas pra um site de venda de uma caneta especial.
+
+Possuo dois arquivos importantes:
+- Um design system.html que contem regras de tipografia, cores, layout, animações, ... Que gostaria que fosse utilizado para os padrões estéticas do site
+- Um vídeo1.mp4 que gostaria que ele criasse um efeito de parallax em full screen, estilo o site da Apple(Em que a medida que rolo o site para cima, o vídeo avança, e quando subo, o vídeo volta)
+
+Estou enviando um print com uma referência de layout que gostaria que meu site tivesse: lettering lateral, botões abaixo, detalhes a direita...
+
+Mande ele caprichar nos detalhes, animações, etc...
+
+Pense sobre quais seriam as bibliotecas de JS/CSS que poderiam ser utilizadas via CDN para fazer o que quero da melhor forma possível.
+
+
+python -m http.server 8000
+
+localhost:8000
